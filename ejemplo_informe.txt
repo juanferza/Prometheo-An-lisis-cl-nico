@@ -1,0 +1,45 @@
+INFORME ANATOMOPATOLÓGICO — No. 25P20031
+
+PACIENTE
+Nombre: MARÍA GONZÁLEZ LÓPEZ
+Documento: CC 43829102
+Edad: 54 años
+Sexo: Femenino
+
+INFORMACIÓN CLÍNICA
+Fecha ingreso: 03/02/2025
+Fecha validación: 06/02/2025
+Médico remitente: Dra. Sandra Valderrama
+Especialidad: Dermatología
+
+MUESTRA
+Lesión pigmentada en muslo derecho
+Procedimiento: Biopsia excisional
+
+MACROSCOPIA
+Se recibe fragmento de piel que mide 1.5 x 1.0 x 0.5 cm, con lesión pigmentada central de 0.8 cm de diámetro.
+
+MICROSCOPIA
+Se observa proliferación melanocítica compuesta, simétrica, con maduración en profundidad.
+Las células muestran características fusiformes y epitelioides.
+Se identifican mitosis escasas (< 2 por 10 campos de gran aumento).
+No se observa ulceración.
+Los márgenes quirúrgicos están libres de compromiso.
+
+INMUNOHISTOQUÍMICA
+p16: Expresión positiva difusa en toda la lesión
+Ki67: Índice proliferativo bajo (<5%)
+HMB45: Patrón descendente, con mayor positividad en la porción superficial
+MelanA: Positivo difuso
+
+DIAGNÓSTICO
+Nevus de Spitz benigno, completamente resecado.
+
+RECOMENDACIONES
+Control clínico periódico.
+No se requiere ampliación de márgenes quirúrgicos.
+
+PATÓLOGO RESPONSABLE
+Dr. Carlos Ramírez Soto
+Especialista en Dermatopatología
+Registro: MP 12345

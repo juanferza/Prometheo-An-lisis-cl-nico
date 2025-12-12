@@ -1,0 +1,55 @@
+{
+    "resourceType": "AllergyIntolerance",
+    "id": "allergy-dipirona-pedro-perez",
+    "clinicalStatus": {
+        "coding": [
+            {
+                "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+                "code": "active",
+                "display": "Active"
+            }
+        ]
+    },
+    "verificationStatus": {
+        "coding": [
+            {
+                "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+                "code": "confirmed",
+                "display": "Confirmed"
+            }
+        ]
+    },
+    "type": "allergy",
+    "category": [
+        "medication"
+    ],
+    "code": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "29428003",
+                "display": "Dipyrone"
+            }
+        ],
+        "text": "Dipirona"
+    },
+    "patient": {
+        "identifier": {
+            "use": "official",
+            "type": {
+                "coding": [
+                    {
+                        "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                        "code": "NNCOL",
+                        "display": "National Person Identifier"
+                    }
+                ],
+                "text": "CC"
+            },
+            "system": "urn:oid:2.16.840.1.113883.2.17.6",
+            "value": "123456789"
+        },
+        "display": "Pedro Perez Pereira"
+    },
+    "recordedDate": "2025-12-16T10:00:00-05:00"
+}

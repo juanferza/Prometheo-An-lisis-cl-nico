@@ -1,0 +1,100 @@
+INFORME ANATOMOPATOLÓGICO — No. 25P30142
+
+PACIENTE
+Nombre: PEDRO MARTÍNEZ RODRÍGUEZ
+Documento: CC 52847391
+Edad: 38 años
+Sexo: Masculino
+
+INFORMACIÓN CLÍNICA
+Fecha ingreso: 10/02/2025
+Fecha validación: 13/02/2025
+Médico remitente: Dr. Luis Fernando Torres Gómez
+Especialidad: Dermatología Oncológica
+Institución: Hospital Universitario San Vicente
+
+DATOS CLÍNICOS
+Paciente masculino de 38 años con lesión pigmentada en espalda de aproximadamente 3 años de evolución.
+Refiere cambio de coloración y aumento de tamaño en los últimos 6 meses.
+Antecedentes: No refiere antecedentes familiares de melanoma.
+Dermatoscopia: Lesión asimétrica con múltiples colores y red pigmentaria irregular.
+
+MUESTRA
+Biopsia excisional de lesión pigmentada en región dorsal superior derecha.
+Material recibido fijado en formol al 10%.
+Procedimiento: Escisión elíptica con márgenes de 5 mm.
+
+MACROSCOPIA
+Se recibe espécimen cutáneo elíptico que mide 3.5 x 2.0 x 1.2 cm.
+En la superficie cutánea se identifica lesión pigmentada irregular de bordes mal definidos.
+La lesión mide 2.2 x 1.8 cm, de coloración café oscura a negra.
+Superficie irregular con áreas elevadas y deprimidas.
+Al corte, la pigmentación se extiende hasta el tejido celular subcutáneo.
+
+MICROSCOPIA
+Se observa proliferación melanocítica atípica de disposición predominantemente compuesta.
+La lesión muestra marcada asimetría arquitectural.
+Las células son de morfología variable, predominantemente fusiformes y epitelioides.
+Se identifican células grandes con núcleos vesiculosos y nucléolos prominentes.
+Atipia citológica de moderada a severa.
+Índice mitótico elevado: 8 mitosis por 10 campos de gran aumento.
+Se observan mitosis atípicas.
+Presencia de ulceración focal que compromete el 15% de la lesión.
+La maduración en profundidad es irregular y ausente en algunas áreas.
+El componente dérmico muestra infiltración en patrón nodular.
+Los márgenes laterales están libres de compromiso.
+El margen profundo muestra células atípicas a menos de 1 mm.
+
+INMUNOHISTOQUÍMICA
+Marcadores realizados:
+- p16: Expresión focal y heterogénea, pérdida en áreas centrales (30% de positividad)
+- Ki67: Índice proliferativo elevado (25-30%)
+- HMB45: Positividad difusa en toda la profundidad de la lesión, sin patrón descendente
+- MelanA: Positivo difuso
+- SOX10: Positivo en células tumorales
+- p53: Sobreexpresión nuclear en 40% de las células
+
+Interpretación IHQ:
+El patrón de p16 con pérdida focal, el alto índice de Ki67 y la expresión difusa de HMB45 sin gradiente descendente son hallazgos preocupantes que favorecen comportamiento agresivo.
+
+MUTACIONES
+Estudio molecular pendiente para detección de mutaciones en BRAF, NRAS y otros genes relacionados.
+(Se realizará en muestra parafinada - bloques B1 y B2)
+
+DIAGNÓSTICO
+1. MELANOMA TIPO SPITZ (Melanoma spitzoide)
+   - Breslow: 3.5 mm
+   - Clark: Nivel IV
+   - Ulceración presente
+   - Índice mitótico: 8/10 CGA
+   - Invasión linfovascular: No identificada
+   - Regresión: Ausente
+   - Margen profundo: Comprometido (<1 mm)
+   - Márgenes laterales: Libres
+
+2. ESTADIFICACIÓN PATOLÓGICA (pT3b)
+
+RECOMENDACIONES
+1. Ampliación de márgenes quirúrgicos recomendada (mínimo 2 cm)
+2. Evaluación del margen profundo
+3. Protocolo de estudio de ganglio centinela
+4. Estudio molecular para mutaciones (BRAF, NRAS, KIT)
+5. Seguimiento oncológico especializado
+6. Imágenes de extensión (TAC tórax-abdomen-pelvis)
+7. Control dermatológico cada 3 meses
+
+OBSERVACIONES
+Este caso representa un desafío diagnóstico dado el solapamiento de características entre tumor de Spitz atípico y melanoma spitzoide.
+Los hallazgos morfológicos e inmunohistoquímicos favorecen el diagnóstico de melanoma tipo Spitz.
+Se sugiere correlación clínico-patológica y discusión en junta multidisciplinaria.
+
+PATÓLOGOS RESPONSABLES
+Dra. Ana María Gutiérrez Silva
+Especialista en Dermatopatología
+Registro: MP 45678
+
+Dr. Roberto Sánchez Díaz
+Patólogo Oncólogo
+Registro: MP 56789
+
+Fecha de emisión: 13 de febrero de 2025
